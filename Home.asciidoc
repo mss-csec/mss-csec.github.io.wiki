@@ -1,0 +1,6 @@
+Welcome to the mss-csec.github.io wiki! Contained is documentation on the following:
+
+. Basic maintenance of the site (in progress)
+. How to write and publish posts (in progress)
+. Handover plan (in progress)
+. What to do when CI fails (in progress)
