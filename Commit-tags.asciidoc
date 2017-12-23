@@ -1,0 +1,48 @@
+Smaller tags are deprecated.
+
+[cols="a,a"]
+|====
+|Tag |Use when changes are related to...
+
+|[ci] +
+[ci/build] +
+[ci/config] +
+[ci/deploy] +
+[ci/setup] &#00;
+|CI
+
+|[lessons] +
+~[lesson]~ &#00;
+|The lessons layout, or to the lessons folder in general
+
+|[hero] &#00;
+|The hero. Do _not_ use when changes are page-specific.
+
+|[home] &#00;
+|Edits of the home page
+
+|[pages] &#00;
+|The pages layout, or all pages in general
+
+|[plugins] &#00;
+|Jekyll plugins
+
+|[posts] +
+~[announcements]~ &#00;
+|The posts layout, or announcement posts
+
+|[resources] &#00;
+|The resources layout, or to the resources folder in general
+
+|[schedule] &#00;
+|The handling/parsing of subclub schedules
+
+|[search] &#00;
+|The global search functionality
+
+|[subclubs] &#00;
+|The subclubs layout, or to the display, parsing, or building of subclubs in general
+
+|[<subclub>] &#00;
+|Updates to that specific subclub
+|====
